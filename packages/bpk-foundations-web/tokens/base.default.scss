@@ -24,11 +24,11 @@ $bpk-private-badge-background-normal-night: rgb(36, 51, 70) !default;
 /// @group badge-colors
 $bpk-private-badge-background-loyalty-day: rgb(201, 252, 112) !default;
 /// @group badge-colors
-$bpk-private-badge-background-loyalty-night: rgb(196, 235, 127) !default;
+$bpk-private-badge-background-loyalty-night: rgb(184, 237, 92) !default;
 /// @group border-colors
 $bpk-border-loyalty-day: rgb(201, 252, 112) !default;
 /// @group border-colors
-$bpk-border-loyalty-night: rgb(196, 235, 127) !default;
+$bpk-border-loyalty-night: rgb(184, 237, 92) !default;
 /// @group canvas-colors
 $bpk-canvas-day: rgb(255, 255, 255) !default;
 /// @group canvas-colors
@@ -52,9 +52,9 @@ $bpk-core-primary-night: rgb(5, 65, 132) !default;
 /// @group core-colors
 $bpk-core-loyalty-day: rgb(201, 252, 112) !default;
 /// @group core-colors
-$bpk-core-loyalty-night: rgb(196, 235, 127) !default;
+$bpk-core-loyalty-night: rgb(184, 237, 92) !default;
 /// @group status-colors
-$bpk-status-loyalty-spot-night: rgb(196, 235, 127) !default;
+$bpk-status-loyalty-spot-night: rgb(184, 237, 92) !default;
 /// @group status-colors
 $bpk-status-success-spot-night: rgb(98, 241, 198) !default;
 /// @group status-colors
@@ -96,7 +96,7 @@ $bpk-surface-default-day: rgb(255, 255, 255) !default;
 /// @group surface-colors
 $bpk-surface-contrast-night: rgb(1, 9, 19) !default;
 /// @group surface-colors
-$bpk-surface-loyalty-night: rgb(196, 235, 127) !default;
+$bpk-surface-loyalty-night: rgb(184, 237, 92) !default;
 /// @group surface-colors
 $bpk-surface-contrast-day: rgb(5, 32, 60) !default;
 /// @group surface-colors
@@ -352,7 +352,7 @@ $bpk-private-button-destructive-pressed-background-night: rgb(255, 100, 156) !de
 /// @group button-colors
 $bpk-private-button-primary-pressed-background-night: rgb(5, 65, 132) !default;
 /// @group button-colors
-$bpk-private-button-loyalty-pressed-background-day: rgb(184, 237, 92) !default;
+$bpk-private-button-loyalty-pressed-background-day: rgb(167, 200, 108) !default;
 /// @group button-colors
 $bpk-private-button-primary-on-light-disabled-background-day: rgb(224, 228, 233) !default;
 /// @group button-colors
@@ -362,7 +362,7 @@ $bpk-private-button-primary-normal-background-day: rgb(5, 32, 60) !default;
 /// @group button-colors
 $bpk-private-button-destructive-normal-background-day: rgb(224, 228, 233) !default;
 /// @group button-colors
-$bpk-private-button-loyalty-normal-background-night: rgb(196, 235, 127) !default;
+$bpk-private-button-loyalty-normal-background-night: rgb(184, 237, 92) !default;
 /// @group button-colors
 $bpk-private-button-link-on-dark-pressed-foreground-night: rgba(255, 255, 255, 0.5) !default;
 /// @group button-colors
