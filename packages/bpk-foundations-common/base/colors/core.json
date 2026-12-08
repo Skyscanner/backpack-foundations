@@ -26,6 +26,12 @@
     },
     "CORE_PRIMARY_NIGHT": {
       "value": "{!NIGHT_SKY}"
+    },
+    "CORE_LOYALTY_DAY": {
+      "value": "{!COMPASS_GREEN_50}"
+    },
+    "CORE_LOYALTY_NIGHT": {
+      "value": "{!DARK_COMPASS_GREEN_50}"
     }
   }
 }

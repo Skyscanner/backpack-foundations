@@ -21,6 +21,14 @@
 $bpk-private-badge-background-normal-day: rgb(239, 243, 248);
 /// @group badge-colors
 $bpk-private-badge-background-normal-night: rgb(36, 51, 70);
+/// @group badge-colors
+$bpk-private-badge-background-loyalty-day: rgb(201, 252, 112);
+/// @group badge-colors
+$bpk-private-badge-background-loyalty-night: rgb(196, 235, 127);
+/// @group border-colors
+$bpk-border-loyalty-day: rgb(201, 252, 112);
+/// @group border-colors
+$bpk-border-loyalty-night: rgb(196, 235, 127);
 /// @group canvas-colors
 $bpk-canvas-day: rgb(255, 255, 255);
 /// @group canvas-colors
@@ -41,8 +49,12 @@ $bpk-core-accent-night: rgb(132, 233, 255);
 $bpk-core-primary-day: rgb(5, 32, 60);
 /// @group core-colors
 $bpk-core-primary-night: rgb(5, 65, 132);
+/// @group core-colors
+$bpk-core-loyalty-day: rgb(201, 252, 112);
+/// @group core-colors
+$bpk-core-loyalty-night: rgb(196, 235, 127);
 /// @group status-colors
-$bpk-status-loyalty-spot-night: rgb(201, 252, 112);
+$bpk-status-loyalty-spot-night: rgb(196, 235, 127);
 /// @group status-colors
 $bpk-status-success-spot-night: rgb(98, 241, 198);
 /// @group status-colors
@@ -84,7 +96,11 @@ $bpk-surface-default-day: rgb(255, 255, 255);
 /// @group surface-colors
 $bpk-surface-contrast-night: rgb(1, 9, 19);
 /// @group surface-colors
+$bpk-surface-loyalty-night: rgb(196, 235, 127);
+/// @group surface-colors
 $bpk-surface-contrast-day: rgb(5, 32, 60);
+/// @group surface-colors
+$bpk-surface-loyalty-day: rgb(201, 252, 112);
 /// @group surface-colors
 $bpk-surface-elevated-night: rgb(36, 51, 70);
 /// @group surface-colors
@@ -128,11 +144,15 @@ $bpk-text-success-night: rgb(98, 241, 198);
 /// @group text-colors
 $bpk-text-disabled-day: rgba(0, 0, 0, 0.2);
 /// @group text-colors
+$bpk-text-loyalty-night: rgb(201, 252, 112);
+/// @group text-colors
 $bpk-text-primary-day: rgb(22, 22, 22);
 /// @group text-colors
 $bpk-text-success-day: rgb(12, 131, 138);
 /// @group text-colors
 $bpk-text-error-night: rgb(255, 100, 156);
+/// @group text-colors
+$bpk-text-loyalty-day: rgb(201, 252, 112);
 /// @group text-colors
 $bpk-text-error-day: rgb(231, 8, 102);
 /// @group text-colors
@@ -318,6 +338,8 @@ $bpk-private-button-link-pressed-foreground-night: rgb(209, 247, 255);
 /// @group button-colors
 $bpk-private-button-secondary-on-dark-pressed-background-day: rgb(4, 24, 45);
 /// @group button-colors
+$bpk-private-button-loyalty-pressed-background-night: rgb(167, 200, 108);
+/// @group button-colors
 $bpk-private-button-primary-on-light-disabled-background-night: rgb(11, 18, 29);
 /// @group button-colors
 $bpk-private-button-link-pressed-foreground-day: rgb(2, 77, 175);
@@ -330,6 +352,8 @@ $bpk-private-button-destructive-pressed-background-night: rgb(255, 100, 156);
 /// @group button-colors
 $bpk-private-button-primary-pressed-background-night: rgb(5, 65, 132);
 /// @group button-colors
+$bpk-private-button-loyalty-pressed-background-day: rgb(184, 237, 92);
+/// @group button-colors
 $bpk-private-button-primary-on-light-disabled-background-day: rgb(224, 228, 233);
 /// @group button-colors
 $bpk-private-button-primary-on-dark-disabled-background-night: rgb(11, 18, 29);
@@ -337,6 +361,8 @@ $bpk-private-button-primary-on-dark-disabled-background-night: rgb(11, 18, 29);
 $bpk-private-button-primary-normal-background-day: rgb(5, 32, 60);
 /// @group button-colors
 $bpk-private-button-destructive-normal-background-day: rgb(224, 228, 233);
+/// @group button-colors
+$bpk-private-button-loyalty-normal-background-night: rgb(196, 235, 127);
 /// @group button-colors
 $bpk-private-button-link-on-dark-pressed-foreground-night: rgba(255, 255, 255, 0.5);
 /// @group button-colors
@@ -347,6 +373,8 @@ $bpk-private-button-primary-pressed-background-day: rgb(21, 70, 121);
 $bpk-private-button-primary-on-dark-disabled-background-day: rgb(224, 228, 233);
 /// @group button-colors
 $bpk-private-button-link-on-dark-normal-foreground-night: rgb(255, 255, 255);
+/// @group button-colors
+$bpk-private-button-loyalty-normal-background-day: rgb(201, 252, 112);
 /// @group button-colors
 $bpk-private-button-disabled-background-night: rgb(11, 18, 29);
 /// @group button-colors

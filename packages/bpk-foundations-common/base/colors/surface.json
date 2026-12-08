@@ -54,6 +54,12 @@
     },
     "SURFACE_TINT_NIGHT": {
       "value": "{!WHITE_ALPHA_10}"
+    },
+    "SURFACE_LOYALTY_DAY": {
+      "value": "{!COMPASS_GREEN_50}"
+    },
+    "SURFACE_LOYALTY_NIGHT": {
+      "value": "{!DARK_COMPASS_GREEN_50}"
     }
   }
 }

@@ -80,6 +80,12 @@
     },
     "TEXT_HERO_NIGHT": {
       "value": "{!NIGHT_GREY_10}"
+    },
+    "TEXT_LOYALTY_DAY": {
+      "value": "{!COMPASS_GREEN_50}"
+    },
+    "TEXT_LOYALTY_NIGHT": {
+      "value": "{!COMPASS_GREEN_50}"
     }
   }
 }

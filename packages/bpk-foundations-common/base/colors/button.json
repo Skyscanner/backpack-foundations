@@ -166,6 +166,18 @@
       },
       "PRIVATE_BUTTON_LINK_ON_DARK_DISABLED_FOREGROUND_NIGHT": {
         "value": "{!WHITE_ALPHA_20}"
+      },
+      "PRIVATE_BUTTON_LOYALTY_NORMAL_BACKGROUND_DAY": {
+        "value": "{!COMPASS_GREEN_50}"
+      },
+      "PRIVATE_BUTTON_LOYALTY_NORMAL_BACKGROUND_NIGHT": {
+        "value": "{!DARK_COMPASS_GREEN_50}"
+      },
+      "PRIVATE_BUTTON_LOYALTY_PRESSED_BACKGROUND_DAY": {
+        "value": "{!COMPASS_GREEN_60}"
+      },
+      "PRIVATE_BUTTON_LOYALTY_PRESSED_BACKGROUND_NIGHT": {
+        "value": "{!DARK_COMPASS_GREEN_60}"
       }
     }
   }

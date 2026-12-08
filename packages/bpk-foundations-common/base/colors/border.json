@@ -1,0 +1,17 @@
+{
+  "imports": [
+    "./aliases.json"
+  ],
+  "global": {
+    "type": "color",
+    "category": "border-colors"
+  },
+  "props": {
+    "BORDER_LOYALTY_DAY": {
+      "value": "{!COMPASS_GREEN_50}"
+    },
+    "BORDER_LOYALTY_NIGHT": {
+      "value": "{!DARK_COMPASS_GREEN_50}"
+    }
+  }
+}

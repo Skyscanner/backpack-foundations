@@ -19,6 +19,10 @@
  */
 export const privateBadgeBackgroundNormalDay = "rgb(239, 243, 248)";
 export const privateBadgeBackgroundNormalNight = "rgb(36, 51, 70)";
+export const privateBadgeBackgroundLoyaltyDay = "rgb(201, 252, 112)";
+export const privateBadgeBackgroundLoyaltyNight = "rgb(196, 235, 127)";
+export const borderLoyaltyDay = "rgb(201, 252, 112)";
+export const borderLoyaltyNight = "rgb(196, 235, 127)";
 export const canvasDay = "rgb(255, 255, 255)";
 export const canvasNight = "rgb(1, 9, 19)";
 export const canvasContrastDay = "rgb(239, 243, 248)";
@@ -29,7 +33,9 @@ export const coreAccentDay = "rgb(0, 98, 227)";
 export const coreAccentNight = "rgb(132, 233, 255)";
 export const corePrimaryDay = "rgb(5, 32, 60)";
 export const corePrimaryNight = "rgb(5, 65, 132)";
-export const statusLoyaltySpotNight = "rgb(201, 252, 112)";
+export const coreLoyaltyDay = "rgb(201, 252, 112)";
+export const coreLoyaltyNight = "rgb(196, 235, 127)";
+export const statusLoyaltySpotNight = "rgb(196, 235, 127)";
 export const statusSuccessSpotNight = "rgb(98, 241, 198)";
 export const statusSuccessFillNight = "rgb(177, 255, 231)";
 export const statusLoyaltySpotDay = "rgb(201, 252, 112)";
@@ -50,7 +56,9 @@ export const surfaceHeroDay = "rgb(0, 98, 227)";
 export const surfaceTintDay = "rgba(255, 255, 255, 0.1)";
 export const surfaceDefaultDay = "rgb(255, 255, 255)";
 export const surfaceContrastNight = "rgb(1, 9, 19)";
+export const surfaceLoyaltyNight = "rgb(196, 235, 127)";
 export const surfaceContrastDay = "rgb(5, 32, 60)";
+export const surfaceLoyaltyDay = "rgb(201, 252, 112)";
 export const surfaceElevatedNight = "rgb(36, 51, 70)";
 export const surfaceLowContrastNight = "rgb(36, 51, 70)";
 export const surfaceSubtleNight = "rgb(36, 51, 70)";
@@ -72,9 +80,11 @@ export const textHeroDay = "rgb(0, 98, 227)";
 export const textPrimaryNight = "rgb(255, 255, 255)";
 export const textSuccessNight = "rgb(98, 241, 198)";
 export const textDisabledDay = "rgba(0, 0, 0, 0.2)";
+export const textLoyaltyNight = "rgb(201, 252, 112)";
 export const textPrimaryDay = "rgb(22, 22, 22)";
 export const textSuccessDay = "rgb(12, 131, 138)";
 export const textErrorNight = "rgb(255, 100, 156)";
+export const textLoyaltyDay = "rgb(201, 252, 112)";
 export const textErrorDay = "rgb(231, 8, 102)";
 export const textPrimaryInverseNight = "rgb(1, 9, 19)";
 export const textSecondaryNight = "rgb(189, 196, 203)";
@@ -167,21 +177,25 @@ export const privateButtonPrimaryOnDarkNormalBackgroundDay = "rgb(255, 255, 255)
 export const privateButtonPrimaryOnDarkDisabledForegroundDay = "rgba(0, 0, 0, 0.2)";
 export const privateButtonLinkPressedForegroundNight = "rgb(209, 247, 255)";
 export const privateButtonSecondaryOnDarkPressedBackgroundDay = "rgb(4, 24, 45)";
+export const privateButtonLoyaltyPressedBackgroundNight = "rgb(167, 200, 108)";
 export const privateButtonPrimaryOnLightDisabledBackgroundNight = "rgb(11, 18, 29)";
 export const privateButtonLinkPressedForegroundDay = "rgb(2, 77, 175)";
 export const privateButtonDestructiveNormalBackgroundNight = "rgb(36, 51, 70)";
 export const privateButtonPrimaryNormalBackgroundNight = "rgb(2, 77, 175)";
 export const privateButtonDestructivePressedBackgroundNight = "rgb(255, 100, 156)";
 export const privateButtonPrimaryPressedBackgroundNight = "rgb(5, 65, 132)";
+export const privateButtonLoyaltyPressedBackgroundDay = "rgb(184, 237, 92)";
 export const privateButtonPrimaryOnLightDisabledBackgroundDay = "rgb(224, 228, 233)";
 export const privateButtonPrimaryOnDarkDisabledBackgroundNight = "rgb(11, 18, 29)";
 export const privateButtonPrimaryNormalBackgroundDay = "rgb(5, 32, 60)";
 export const privateButtonDestructiveNormalBackgroundDay = "rgb(224, 228, 233)";
+export const privateButtonLoyaltyNormalBackgroundNight = "rgb(196, 235, 127)";
 export const privateButtonLinkOnDarkPressedForegroundNight = "rgba(255, 255, 255, 0.5)";
 export const privateButtonDestructivePressedBackgroundDay = "rgb(231, 8, 102)";
 export const privateButtonPrimaryPressedBackgroundDay = "rgb(21, 70, 121)";
 export const privateButtonPrimaryOnDarkDisabledBackgroundDay = "rgb(224, 228, 233)";
 export const privateButtonLinkOnDarkNormalForegroundNight = "rgb(255, 255, 255)";
+export const privateButtonLoyaltyNormalBackgroundDay = "rgb(201, 252, 112)";
 export const privateButtonDisabledBackgroundNight = "rgb(11, 18, 29)";
 export const privateButtonSecondaryOnDarkNormalBackgroundNight = "rgba(255, 255, 255, 0.1)";
 export const privateButtonSecondaryOnDarkDisabledForegroundNight = "rgba(255, 255, 255, 0.2)";
@@ -449,6 +463,12 @@ durationBase,
 export const badgeColors = {
 privateBadgeBackgroundNormalDay,
 privateBadgeBackgroundNormalNight,
+privateBadgeBackgroundLoyaltyDay,
+privateBadgeBackgroundLoyaltyNight,
+};
+export const borderColors = {
+borderLoyaltyDay,
+borderLoyaltyNight,
 };
 export const borders = {
 borderSizeSm,
@@ -510,21 +530,25 @@ privateButtonPrimaryOnDarkNormalBackgroundDay,
 privateButtonPrimaryOnDarkDisabledForegroundDay,
 privateButtonLinkPressedForegroundNight,
 privateButtonSecondaryOnDarkPressedBackgroundDay,
+privateButtonLoyaltyPressedBackgroundNight,
 privateButtonPrimaryOnLightDisabledBackgroundNight,
 privateButtonLinkPressedForegroundDay,
 privateButtonDestructiveNormalBackgroundNight,
 privateButtonPrimaryNormalBackgroundNight,
 privateButtonDestructivePressedBackgroundNight,
 privateButtonPrimaryPressedBackgroundNight,
+privateButtonLoyaltyPressedBackgroundDay,
 privateButtonPrimaryOnLightDisabledBackgroundDay,
 privateButtonPrimaryOnDarkDisabledBackgroundNight,
 privateButtonPrimaryNormalBackgroundDay,
 privateButtonDestructiveNormalBackgroundDay,
+privateButtonLoyaltyNormalBackgroundNight,
 privateButtonLinkOnDarkPressedForegroundNight,
 privateButtonDestructivePressedBackgroundDay,
 privateButtonPrimaryPressedBackgroundDay,
 privateButtonPrimaryOnDarkDisabledBackgroundDay,
 privateButtonLinkOnDarkNormalForegroundNight,
+privateButtonLoyaltyNormalBackgroundDay,
 privateButtonDisabledBackgroundNight,
 privateButtonSecondaryOnDarkNormalBackgroundNight,
 privateButtonSecondaryOnDarkDisabledForegroundNight,
@@ -640,6 +664,8 @@ coreAccentDay,
 coreAccentNight,
 corePrimaryDay,
 corePrimaryNight,
+coreLoyaltyDay,
+coreLoyaltyNight,
 };
 export const flare = {
 flareHeightDesktop,
@@ -860,7 +886,9 @@ surfaceHeroDay,
 surfaceTintDay,
 surfaceDefaultDay,
 surfaceContrastNight,
+surfaceLoyaltyNight,
 surfaceContrastDay,
+surfaceLoyaltyDay,
 surfaceElevatedNight,
 surfaceLowContrastNight,
 surfaceSubtleNight,
@@ -888,9 +916,11 @@ textHeroDay,
 textPrimaryNight,
 textSuccessNight,
 textDisabledDay,
+textLoyaltyNight,
 textPrimaryDay,
 textSuccessDay,
 textErrorNight,
+textLoyaltyDay,
 textErrorDay,
 textPrimaryInverseNight,
 textSecondaryNight,

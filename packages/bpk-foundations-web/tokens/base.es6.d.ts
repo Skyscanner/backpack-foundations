@@ -19,6 +19,10 @@
  */
 export declare const privateBadgeBackgroundNormalDay = "rgb(239, 243, 248)" as const;
 export declare const privateBadgeBackgroundNormalNight = "rgb(36, 51, 70)" as const;
+export declare const privateBadgeBackgroundLoyaltyDay = "rgb(201, 252, 112)" as const;
+export declare const privateBadgeBackgroundLoyaltyNight = "rgb(196, 235, 127)" as const;
+export declare const borderLoyaltyDay = "rgb(201, 252, 112)" as const;
+export declare const borderLoyaltyNight = "rgb(196, 235, 127)" as const;
 export declare const canvasDay = "rgb(255, 255, 255)" as const;
 export declare const canvasNight = "rgb(1, 9, 19)" as const;
 export declare const canvasContrastDay = "rgb(239, 243, 248)" as const;
@@ -29,7 +33,9 @@ export declare const coreAccentDay = "rgb(0, 98, 227)" as const;
 export declare const coreAccentNight = "rgb(132, 233, 255)" as const;
 export declare const corePrimaryDay = "rgb(5, 32, 60)" as const;
 export declare const corePrimaryNight = "rgb(5, 65, 132)" as const;
-export declare const statusLoyaltySpotNight = "rgb(201, 252, 112)" as const;
+export declare const coreLoyaltyDay = "rgb(201, 252, 112)" as const;
+export declare const coreLoyaltyNight = "rgb(196, 235, 127)" as const;
+export declare const statusLoyaltySpotNight = "rgb(196, 235, 127)" as const;
 export declare const statusSuccessSpotNight = "rgb(98, 241, 198)" as const;
 export declare const statusSuccessFillNight = "rgb(177, 255, 231)" as const;
 export declare const statusLoyaltySpotDay = "rgb(201, 252, 112)" as const;
@@ -50,7 +56,9 @@ export declare const surfaceHeroDay = "rgb(0, 98, 227)" as const;
 export declare const surfaceTintDay = "rgba(255, 255, 255, 0.1)" as const;
 export declare const surfaceDefaultDay = "rgb(255, 255, 255)" as const;
 export declare const surfaceContrastNight = "rgb(1, 9, 19)" as const;
+export declare const surfaceLoyaltyNight = "rgb(196, 235, 127)" as const;
 export declare const surfaceContrastDay = "rgb(5, 32, 60)" as const;
+export declare const surfaceLoyaltyDay = "rgb(201, 252, 112)" as const;
 export declare const surfaceElevatedNight = "rgb(36, 51, 70)" as const;
 export declare const surfaceLowContrastNight = "rgb(36, 51, 70)" as const;
 export declare const surfaceSubtleNight = "rgb(36, 51, 70)" as const;
@@ -72,9 +80,11 @@ export declare const textHeroDay = "rgb(0, 98, 227)" as const;
 export declare const textPrimaryNight = "rgb(255, 255, 255)" as const;
 export declare const textSuccessNight = "rgb(98, 241, 198)" as const;
 export declare const textDisabledDay = "rgba(0, 0, 0, 0.2)" as const;
+export declare const textLoyaltyNight = "rgb(201, 252, 112)" as const;
 export declare const textPrimaryDay = "rgb(22, 22, 22)" as const;
 export declare const textSuccessDay = "rgb(12, 131, 138)" as const;
 export declare const textErrorNight = "rgb(255, 100, 156)" as const;
+export declare const textLoyaltyDay = "rgb(201, 252, 112)" as const;
 export declare const textErrorDay = "rgb(231, 8, 102)" as const;
 export declare const textPrimaryInverseNight = "rgb(1, 9, 19)" as const;
 export declare const textSecondaryNight = "rgb(189, 196, 203)" as const;
@@ -167,21 +177,25 @@ export declare const privateButtonPrimaryOnDarkNormalBackgroundDay = "rgb(255, 2
 export declare const privateButtonPrimaryOnDarkDisabledForegroundDay = "rgba(0, 0, 0, 0.2)" as const;
 export declare const privateButtonLinkPressedForegroundNight = "rgb(209, 247, 255)" as const;
 export declare const privateButtonSecondaryOnDarkPressedBackgroundDay = "rgb(4, 24, 45)" as const;
+export declare const privateButtonLoyaltyPressedBackgroundNight = "rgb(167, 200, 108)" as const;
 export declare const privateButtonPrimaryOnLightDisabledBackgroundNight = "rgb(11, 18, 29)" as const;
 export declare const privateButtonLinkPressedForegroundDay = "rgb(2, 77, 175)" as const;
 export declare const privateButtonDestructiveNormalBackgroundNight = "rgb(36, 51, 70)" as const;
 export declare const privateButtonPrimaryNormalBackgroundNight = "rgb(2, 77, 175)" as const;
 export declare const privateButtonDestructivePressedBackgroundNight = "rgb(255, 100, 156)" as const;
 export declare const privateButtonPrimaryPressedBackgroundNight = "rgb(5, 65, 132)" as const;
+export declare const privateButtonLoyaltyPressedBackgroundDay = "rgb(184, 237, 92)" as const;
 export declare const privateButtonPrimaryOnLightDisabledBackgroundDay = "rgb(224, 228, 233)" as const;
 export declare const privateButtonPrimaryOnDarkDisabledBackgroundNight = "rgb(11, 18, 29)" as const;
 export declare const privateButtonPrimaryNormalBackgroundDay = "rgb(5, 32, 60)" as const;
 export declare const privateButtonDestructiveNormalBackgroundDay = "rgb(224, 228, 233)" as const;
+export declare const privateButtonLoyaltyNormalBackgroundNight = "rgb(196, 235, 127)" as const;
 export declare const privateButtonLinkOnDarkPressedForegroundNight = "rgba(255, 255, 255, 0.5)" as const;
 export declare const privateButtonDestructivePressedBackgroundDay = "rgb(231, 8, 102)" as const;
 export declare const privateButtonPrimaryPressedBackgroundDay = "rgb(21, 70, 121)" as const;
 export declare const privateButtonPrimaryOnDarkDisabledBackgroundDay = "rgb(224, 228, 233)" as const;
 export declare const privateButtonLinkOnDarkNormalForegroundNight = "rgb(255, 255, 255)" as const;
+export declare const privateButtonLoyaltyNormalBackgroundDay = "rgb(201, 252, 112)" as const;
 export declare const privateButtonDisabledBackgroundNight = "rgb(11, 18, 29)" as const;
 export declare const privateButtonSecondaryOnDarkNormalBackgroundNight = "rgba(255, 255, 255, 0.1)" as const;
 export declare const privateButtonSecondaryOnDarkDisabledForegroundNight = "rgba(255, 255, 255, 0.2)" as const;
@@ -449,6 +463,12 @@ durationBase,
 export declare const badgeColors = {
 privateBadgeBackgroundNormalDay,
 privateBadgeBackgroundNormalNight,
+privateBadgeBackgroundLoyaltyDay,
+privateBadgeBackgroundLoyaltyNight,
+} as const;
+export declare const borderColors = {
+borderLoyaltyDay,
+borderLoyaltyNight,
 } as const;
 export declare const borders = {
 borderSizeSm,
@@ -510,21 +530,25 @@ privateButtonPrimaryOnDarkNormalBackgroundDay,
 privateButtonPrimaryOnDarkDisabledForegroundDay,
 privateButtonLinkPressedForegroundNight,
 privateButtonSecondaryOnDarkPressedBackgroundDay,
+privateButtonLoyaltyPressedBackgroundNight,
 privateButtonPrimaryOnLightDisabledBackgroundNight,
 privateButtonLinkPressedForegroundDay,
 privateButtonDestructiveNormalBackgroundNight,
 privateButtonPrimaryNormalBackgroundNight,
 privateButtonDestructivePressedBackgroundNight,
 privateButtonPrimaryPressedBackgroundNight,
+privateButtonLoyaltyPressedBackgroundDay,
 privateButtonPrimaryOnLightDisabledBackgroundDay,
 privateButtonPrimaryOnDarkDisabledBackgroundNight,
 privateButtonPrimaryNormalBackgroundDay,
 privateButtonDestructiveNormalBackgroundDay,
+privateButtonLoyaltyNormalBackgroundNight,
 privateButtonLinkOnDarkPressedForegroundNight,
 privateButtonDestructivePressedBackgroundDay,
 privateButtonPrimaryPressedBackgroundDay,
 privateButtonPrimaryOnDarkDisabledBackgroundDay,
 privateButtonLinkOnDarkNormalForegroundNight,
+privateButtonLoyaltyNormalBackgroundDay,
 privateButtonDisabledBackgroundNight,
 privateButtonSecondaryOnDarkNormalBackgroundNight,
 privateButtonSecondaryOnDarkDisabledForegroundNight,
@@ -640,6 +664,8 @@ coreAccentDay,
 coreAccentNight,
 corePrimaryDay,
 corePrimaryNight,
+coreLoyaltyDay,
+coreLoyaltyNight,
 } as const;
 export declare const flare = {
 flareHeightDesktop,
@@ -860,7 +886,9 @@ surfaceHeroDay,
 surfaceTintDay,
 surfaceDefaultDay,
 surfaceContrastNight,
+surfaceLoyaltyNight,
 surfaceContrastDay,
+surfaceLoyaltyDay,
 surfaceElevatedNight,
 surfaceLowContrastNight,
 surfaceSubtleNight,
@@ -888,9 +916,11 @@ textHeroDay,
 textPrimaryNight,
 textSuccessNight,
 textDisabledDay,
+textLoyaltyNight,
 textPrimaryDay,
 textSuccessDay,
 textErrorNight,
+textLoyaltyDay,
 textErrorDay,
 textPrimaryInverseNight,
 textSecondaryNight,
