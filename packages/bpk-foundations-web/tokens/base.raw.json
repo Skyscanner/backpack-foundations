@@ -27,6 +27,12 @@
     "BABY_BLUE": {
       "value": "#E3F0FF"
     },
+    "COMPASS_GREEN_60": {
+      "value": "#A7C86C"
+    },
+    "COMPASS_GREEN_50": {
+      "value": "#C9FC70"
+    },
     "PRIMARY_GRADIENT_LIGHT": {
       "value": "#02DDD8"
     },
@@ -35,6 +41,9 @@
     },
     "DARK_SKY_85": {
       "value": "#154679"
+    },
+    "COMPASS_GREEN_40": {
+      "value": "#D0EF99"
     },
     "GREY_05": {
       "value": "#F5F7FA"
@@ -57,8 +66,17 @@
     "WHITE": {
       "value": "#ffffff"
     },
+    "DARK_COMPASS_GREEN_60": {
+      "value": "#A7C86C"
+    },
     "CHARCOAL": {
       "value": "#161616"
+    },
+    "DARK_COMPASS_GREEN_50": {
+      "value": "#B8ED5C"
+    },
+    "DARK_COMPASS_GREEN_40": {
+      "value": "#C4EB7F"
     },
     "GREEN_MUTED": {
       "value": "#D4FFF2"
@@ -128,9 +146,6 @@
     },
     "BLACK_ALPHA_70": {
       "value": "#000000B3"
-    },
-    "LOYALTY_SPOT": {
-      "value": "#C9FC70"
     },
     "NIGHT_GREY_25": {
       "value": "#243346"
@@ -502,6 +517,34 @@
       "originalValue": "{!NIGHT_GREY_25}",
       "name": "PRIVATE_BADGE_BACKGROUND_NORMAL_NIGHT"
     },
+    "PRIVATE_BADGE_BACKGROUND_LOYALTY_DAY": {
+      "type": "color",
+      "category": "badge-colors",
+      "value": "rgb(201, 252, 112)",
+      "originalValue": "{!COMPASS_GREEN_50}",
+      "name": "PRIVATE_BADGE_BACKGROUND_LOYALTY_DAY"
+    },
+    "PRIVATE_BADGE_BACKGROUND_LOYALTY_NIGHT": {
+      "type": "color",
+      "category": "badge-colors",
+      "value": "rgb(184, 237, 92)",
+      "originalValue": "{!DARK_COMPASS_GREEN_50}",
+      "name": "PRIVATE_BADGE_BACKGROUND_LOYALTY_NIGHT"
+    },
+    "BORDER_LOYALTY_DAY": {
+      "type": "color",
+      "category": "border-colors",
+      "value": "rgb(201, 252, 112)",
+      "originalValue": "{!COMPASS_GREEN_50}",
+      "name": "BORDER_LOYALTY_DAY"
+    },
+    "BORDER_LOYALTY_NIGHT": {
+      "type": "color",
+      "category": "border-colors",
+      "value": "rgb(184, 237, 92)",
+      "originalValue": "{!DARK_COMPASS_GREEN_50}",
+      "name": "BORDER_LOYALTY_NIGHT"
+    },
     "CANVAS_DAY": {
       "type": "color",
       "category": "canvas-colors",
@@ -574,11 +617,25 @@
       "originalValue": "{!NIGHT_SKY}",
       "name": "CORE_PRIMARY_NIGHT"
     },
+    "CORE_LOYALTY_DAY": {
+      "type": "color",
+      "category": "core-colors",
+      "value": "rgb(201, 252, 112)",
+      "originalValue": "{!COMPASS_GREEN_50}",
+      "name": "CORE_LOYALTY_DAY"
+    },
+    "CORE_LOYALTY_NIGHT": {
+      "type": "color",
+      "category": "core-colors",
+      "value": "rgb(184, 237, 92)",
+      "originalValue": "{!DARK_COMPASS_GREEN_50}",
+      "name": "CORE_LOYALTY_NIGHT"
+    },
     "STATUS_LOYALTY_SPOT_NIGHT": {
       "type": "color",
       "category": "status-colors",
-      "value": "rgb(201, 252, 112)",
-      "originalValue": "{!LOYALTY_SPOT}",
+      "value": "rgb(184, 237, 92)",
+      "originalValue": "{!DARK_COMPASS_GREEN_50}",
       "name": "STATUS_LOYALTY_SPOT_NIGHT"
     },
     "STATUS_SUCCESS_SPOT_NIGHT": {
@@ -599,7 +656,7 @@
       "type": "color",
       "category": "status-colors",
       "value": "rgb(201, 252, 112)",
-      "originalValue": "{!LOYALTY_SPOT}",
+      "originalValue": "{!COMPASS_GREEN_50}",
       "name": "STATUS_LOYALTY_SPOT_DAY"
     },
     "STATUS_SUCCESS_SPOT_DAY": {
@@ -721,12 +778,26 @@
       "originalValue": "{!NIGHT_GREY_10}",
       "name": "SURFACE_CONTRAST_NIGHT"
     },
+    "SURFACE_LOYALTY_NIGHT": {
+      "type": "color",
+      "category": "surface-colors",
+      "value": "rgb(184, 237, 92)",
+      "originalValue": "{!DARK_COMPASS_GREEN_50}",
+      "name": "SURFACE_LOYALTY_NIGHT"
+    },
     "SURFACE_CONTRAST_DAY": {
       "type": "color",
       "category": "surface-colors",
       "value": "rgb(5, 32, 60)",
       "originalValue": "{!DARK_SKY}",
       "name": "SURFACE_CONTRAST_DAY"
+    },
+    "SURFACE_LOYALTY_DAY": {
+      "type": "color",
+      "category": "surface-colors",
+      "value": "rgb(201, 252, 112)",
+      "originalValue": "{!COMPASS_GREEN_50}",
+      "name": "SURFACE_LOYALTY_DAY"
     },
     "SURFACE_ELEVATED_NIGHT": {
       "type": "color",
@@ -877,6 +948,13 @@
       "originalValue": "{!BLACK_ALPHA_20}",
       "name": "TEXT_DISABLED_DAY"
     },
+    "TEXT_LOYALTY_NIGHT": {
+      "type": "color",
+      "category": "text-colors",
+      "value": "rgb(201, 252, 112)",
+      "originalValue": "{!COMPASS_GREEN_50}",
+      "name": "TEXT_LOYALTY_NIGHT"
+    },
     "TEXT_PRIMARY_DAY": {
       "type": "color",
       "category": "text-colors",
@@ -897,6 +975,13 @@
       "value": "rgb(255, 100, 156)",
       "originalValue": "{!NIGHT_BERRY}",
       "name": "TEXT_ERROR_NIGHT"
+    },
+    "TEXT_LOYALTY_DAY": {
+      "type": "color",
+      "category": "text-colors",
+      "value": "rgb(201, 252, 112)",
+      "originalValue": "{!COMPASS_GREEN_50}",
+      "name": "TEXT_LOYALTY_DAY"
     },
     "TEXT_ERROR_DAY": {
       "type": "color",
@@ -1542,6 +1627,13 @@
       "originalValue": "{!MIDNIGHT_SKY}",
       "name": "PRIVATE_BUTTON_SECONDARY_ON_DARK_PRESSED_BACKGROUND_DAY"
     },
+    "PRIVATE_BUTTON_LOYALTY_PRESSED_BACKGROUND_NIGHT": {
+      "type": "color",
+      "category": "button-colors",
+      "value": "rgb(167, 200, 108)",
+      "originalValue": "{!DARK_COMPASS_GREEN_60}",
+      "name": "PRIVATE_BUTTON_LOYALTY_PRESSED_BACKGROUND_NIGHT"
+    },
     "PRIVATE_BUTTON_PRIMARY_ON_LIGHT_DISABLED_BACKGROUND_NIGHT": {
       "type": "color",
       "category": "button-colors",
@@ -1584,6 +1676,13 @@
       "originalValue": "{!NIGHT_SKY}",
       "name": "PRIVATE_BUTTON_PRIMARY_PRESSED_BACKGROUND_NIGHT"
     },
+    "PRIVATE_BUTTON_LOYALTY_PRESSED_BACKGROUND_DAY": {
+      "type": "color",
+      "category": "button-colors",
+      "value": "rgb(167, 200, 108)",
+      "originalValue": "{!COMPASS_GREEN_60}",
+      "name": "PRIVATE_BUTTON_LOYALTY_PRESSED_BACKGROUND_DAY"
+    },
     "PRIVATE_BUTTON_PRIMARY_ON_LIGHT_DISABLED_BACKGROUND_DAY": {
       "type": "color",
       "category": "button-colors",
@@ -1611,6 +1710,13 @@
       "value": "rgb(224, 228, 233)",
       "originalValue": "{!GREY_20}",
       "name": "PRIVATE_BUTTON_DESTRUCTIVE_NORMAL_BACKGROUND_DAY"
+    },
+    "PRIVATE_BUTTON_LOYALTY_NORMAL_BACKGROUND_NIGHT": {
+      "type": "color",
+      "category": "button-colors",
+      "value": "rgb(184, 237, 92)",
+      "originalValue": "{!DARK_COMPASS_GREEN_50}",
+      "name": "PRIVATE_BUTTON_LOYALTY_NORMAL_BACKGROUND_NIGHT"
     },
     "PRIVATE_BUTTON_LINK_ON_DARK_PRESSED_FOREGROUND_NIGHT": {
       "type": "color",
@@ -1646,6 +1752,13 @@
       "value": "rgb(255, 255, 255)",
       "originalValue": "{!WHITE}",
       "name": "PRIVATE_BUTTON_LINK_ON_DARK_NORMAL_FOREGROUND_NIGHT"
+    },
+    "PRIVATE_BUTTON_LOYALTY_NORMAL_BACKGROUND_DAY": {
+      "type": "color",
+      "category": "button-colors",
+      "value": "rgb(201, 252, 112)",
+      "originalValue": "{!COMPASS_GREEN_50}",
+      "name": "PRIVATE_BUTTON_LOYALTY_NORMAL_BACKGROUND_DAY"
     },
     "PRIVATE_BUTTON_DISABLED_BACKGROUND_NIGHT": {
       "type": "color",

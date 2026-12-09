@@ -1096,6 +1096,34 @@
     },
     {
       "type": "color",
+      "category": "badge-colors",
+      "value": "#c9fc70ff",
+      "originalValue": "{!COMPASS_GREEN_50}",
+      "name": "privateBadgeBackgroundLoyaltyDay"
+    },
+    {
+      "type": "color",
+      "category": "badge-colors",
+      "value": "#b8ed5cff",
+      "originalValue": "{!DARK_COMPASS_GREEN_50}",
+      "name": "privateBadgeBackgroundLoyaltyNight"
+    },
+    {
+      "type": "color",
+      "category": "border-colors",
+      "value": "#c9fc70ff",
+      "originalValue": "{!COMPASS_GREEN_50}",
+      "name": "borderLoyaltyDay"
+    },
+    {
+      "type": "color",
+      "category": "border-colors",
+      "value": "#b8ed5cff",
+      "originalValue": "{!DARK_COMPASS_GREEN_50}",
+      "name": "borderLoyaltyNight"
+    },
+    {
+      "type": "color",
       "category": "canvas-colors",
       "value": "#ffffffff",
       "originalValue": "{!WHITE}",
@@ -1168,9 +1196,23 @@
     },
     {
       "type": "color",
-      "category": "status-colors",
+      "category": "core-colors",
       "value": "#c9fc70ff",
-      "originalValue": "{!LOYALTY_SPOT}",
+      "originalValue": "{!COMPASS_GREEN_50}",
+      "name": "coreLoyaltyDay"
+    },
+    {
+      "type": "color",
+      "category": "core-colors",
+      "value": "#b8ed5cff",
+      "originalValue": "{!DARK_COMPASS_GREEN_50}",
+      "name": "coreLoyaltyNight"
+    },
+    {
+      "type": "color",
+      "category": "status-colors",
+      "value": "#b8ed5cff",
+      "originalValue": "{!DARK_COMPASS_GREEN_50}",
       "name": "statusLoyaltySpotNight"
     },
     {
@@ -1191,7 +1233,7 @@
       "type": "color",
       "category": "status-colors",
       "value": "#c9fc70ff",
-      "originalValue": "{!LOYALTY_SPOT}",
+      "originalValue": "{!COMPASS_GREEN_50}",
       "name": "statusLoyaltySpotDay"
     },
     {
@@ -1316,9 +1358,23 @@
     {
       "type": "color",
       "category": "surface-colors",
+      "value": "#b8ed5cff",
+      "originalValue": "{!DARK_COMPASS_GREEN_50}",
+      "name": "surfaceLoyaltyNight"
+    },
+    {
+      "type": "color",
+      "category": "surface-colors",
       "value": "#05203cff",
       "originalValue": "{!DARK_SKY}",
       "name": "surfaceContrastDay"
+    },
+    {
+      "type": "color",
+      "category": "surface-colors",
+      "value": "#c9fc70ff",
+      "originalValue": "{!COMPASS_GREEN_50}",
+      "name": "surfaceLoyaltyDay"
     },
     {
       "type": "color",
@@ -1472,6 +1528,13 @@
     {
       "type": "color",
       "category": "text-colors",
+      "value": "#c9fc70ff",
+      "originalValue": "{!COMPASS_GREEN_50}",
+      "name": "textLoyaltyNight"
+    },
+    {
+      "type": "color",
+      "category": "text-colors",
       "value": "#161616ff",
       "originalValue": "{!CHARCOAL}",
       "name": "textPrimaryDay"
@@ -1489,6 +1552,13 @@
       "value": "#ff649cff",
       "originalValue": "{!NIGHT_BERRY}",
       "name": "textErrorNight"
+    },
+    {
+      "type": "color",
+      "category": "text-colors",
+      "value": "#c9fc70ff",
+      "originalValue": "{!COMPASS_GREEN_50}",
+      "name": "textLoyaltyDay"
     },
     {
       "type": "color",
@@ -2137,6 +2207,13 @@
     {
       "type": "color",
       "category": "button-colors",
+      "value": "#a7c86cff",
+      "originalValue": "{!DARK_COMPASS_GREEN_60}",
+      "name": "privateButtonLoyaltyPressedBackgroundNight"
+    },
+    {
+      "type": "color",
+      "category": "button-colors",
       "value": "#0b121dff",
       "originalValue": "{!NIGHT_GREY_00}",
       "name": "privateButtonPrimaryOnLightDisabledBackgroundNight"
@@ -2179,6 +2256,13 @@
     {
       "type": "color",
       "category": "button-colors",
+      "value": "#a7c86cff",
+      "originalValue": "{!COMPASS_GREEN_60}",
+      "name": "privateButtonLoyaltyPressedBackgroundDay"
+    },
+    {
+      "type": "color",
+      "category": "button-colors",
       "value": "#e0e4e9ff",
       "originalValue": "{!GREY_20}",
       "name": "privateButtonPrimaryOnLightDisabledBackgroundDay"
@@ -2203,6 +2287,13 @@
       "value": "#e0e4e9ff",
       "originalValue": "{!GREY_20}",
       "name": "privateButtonDestructiveNormalBackgroundDay"
+    },
+    {
+      "type": "color",
+      "category": "button-colors",
+      "value": "#b8ed5cff",
+      "originalValue": "{!DARK_COMPASS_GREEN_50}",
+      "name": "privateButtonLoyaltyNormalBackgroundNight"
     },
     {
       "type": "color",
@@ -2238,6 +2329,13 @@
       "value": "#ffffffff",
       "originalValue": "{!WHITE}",
       "name": "privateButtonLinkOnDarkNormalForegroundNight"
+    },
+    {
+      "type": "color",
+      "category": "button-colors",
+      "value": "#c9fc70ff",
+      "originalValue": "{!COMPASS_GREEN_50}",
+      "name": "privateButtonLoyaltyNormalBackgroundDay"
     },
     {
       "type": "color",
@@ -3307,6 +3405,24 @@
     },
     {
       "type": "color",
+      "category": "badge-colors",
+      "value": "#c9fc70ff",
+      "originalValue": "{!COMPASS_GREEN_50}",
+      "name": "privateBadgeBackgroundLoyaltyColor",
+      "darkValue": "#b8ed5cff",
+      "originalDarkValue": "{!DARK_COMPASS_GREEN_50}"
+    },
+    {
+      "type": "color",
+      "category": "border-colors",
+      "value": "#c9fc70ff",
+      "originalValue": "{!COMPASS_GREEN_50}",
+      "name": "borderLoyaltyColor",
+      "darkValue": "#b8ed5cff",
+      "originalDarkValue": "{!DARK_COMPASS_GREEN_50}"
+    },
+    {
+      "type": "color",
       "category": "canvas-colors",
       "value": "#ffffffff",
       "originalValue": "{!WHITE}",
@@ -3353,12 +3469,21 @@
     },
     {
       "type": "color",
+      "category": "core-colors",
+      "value": "#c9fc70ff",
+      "originalValue": "{!COMPASS_GREEN_50}",
+      "name": "coreLoyaltyColor",
+      "darkValue": "#b8ed5cff",
+      "originalDarkValue": "{!DARK_COMPASS_GREEN_50}"
+    },
+    {
+      "type": "color",
       "category": "status-colors",
       "value": "#c9fc70ff",
-      "originalValue": "{!LOYALTY_SPOT}",
+      "originalValue": "{!COMPASS_GREEN_50}",
       "name": "statusLoyaltySpotColor",
-      "darkValue": "#c9fc70ff",
-      "originalDarkValue": "{!LOYALTY_SPOT}"
+      "darkValue": "#b8ed5cff",
+      "originalDarkValue": "{!DARK_COMPASS_GREEN_50}"
     },
     {
       "type": "color",
@@ -3449,6 +3574,15 @@
       "name": "surfaceContrastColor",
       "darkValue": "#010913ff",
       "originalDarkValue": "{!NIGHT_GREY_10}"
+    },
+    {
+      "type": "color",
+      "category": "surface-colors",
+      "value": "#c9fc70ff",
+      "originalValue": "{!COMPASS_GREEN_50}",
+      "name": "surfaceLoyaltyColor",
+      "darkValue": "#b8ed5cff",
+      "originalDarkValue": "{!DARK_COMPASS_GREEN_50}"
     },
     {
       "type": "color",
@@ -3567,6 +3701,15 @@
       "name": "textSuccessColor",
       "darkValue": "#62f1c6ff",
       "originalDarkValue": "{!NIGHT_GREEN_SPOT}"
+    },
+    {
+      "type": "color",
+      "category": "text-colors",
+      "value": "#c9fc70ff",
+      "originalValue": "{!COMPASS_GREEN_50}",
+      "name": "textLoyaltyColor",
+      "darkValue": "#c9fc70ff",
+      "originalDarkValue": "{!COMPASS_GREEN_50}"
     },
     {
       "type": "color",
@@ -3913,6 +4056,15 @@
     {
       "type": "color",
       "category": "button-colors",
+      "value": "#a7c86cff",
+      "originalValue": "{!COMPASS_GREEN_60}",
+      "name": "privateButtonLoyaltyPressedBackgroundColor",
+      "darkValue": "#a7c86cff",
+      "originalDarkValue": "{!DARK_COMPASS_GREEN_60}"
+    },
+    {
+      "type": "color",
+      "category": "button-colors",
       "value": "#e0e4e9ff",
       "originalValue": "{!GREY_20}",
       "name": "privateButtonPrimaryOnLightDisabledBackgroundColor",
@@ -3963,6 +4115,15 @@
       "name": "privateButtonPrimaryOnDarkDisabledBackgroundColor",
       "darkValue": "#0b121dff",
       "originalDarkValue": "{!NIGHT_GREY_00}"
+    },
+    {
+      "type": "color",
+      "category": "button-colors",
+      "value": "#c9fc70ff",
+      "originalValue": "{!COMPASS_GREEN_50}",
+      "name": "privateButtonLoyaltyNormalBackgroundColor",
+      "darkValue": "#b8ed5cff",
+      "originalDarkValue": "{!DARK_COMPASS_GREEN_50}"
     },
     {
       "type": "color",

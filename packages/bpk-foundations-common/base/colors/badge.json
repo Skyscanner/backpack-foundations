@@ -10,6 +10,12 @@
     },
     "PRIVATE_BADGE_BACKGROUND_NORMAL_NIGHT": {
       "value": "{!NIGHT_GREY_25}"
+    },
+    "PRIVATE_BADGE_BACKGROUND_LOYALTY_DAY": {
+      "value": "{!COMPASS_GREEN_50}"
+    },
+    "PRIVATE_BADGE_BACKGROUND_LOYALTY_NIGHT": {
+      "value": "{!DARK_COMPASS_GREEN_50}"
     }
   }
 }

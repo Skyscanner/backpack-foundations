@@ -44,10 +44,10 @@
       "value": "{!NIGHT_YELLOW_SPOT}"
     },
     "STATUS_LOYALTY_SPOT_DAY": {
-      "value": "{!LOYALTY_SPOT}"
+      "value": "{!COMPASS_GREEN_50}"
     },
     "STATUS_LOYALTY_SPOT_NIGHT": {
-      "value": "{!LOYALTY_SPOT}"
+      "value": "{!DARK_COMPASS_GREEN_50}"
     }
   }
 }
