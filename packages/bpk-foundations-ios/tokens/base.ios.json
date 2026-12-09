@@ -1104,7 +1104,7 @@
     {
       "type": "color",
       "category": "badge-colors",
-      "value": "#b8ed5cff",
+      "value": "#c4eb7fff",
       "originalValue": "{!DARK_COMPASS_GREEN_50}",
       "name": "privateBadgeBackgroundLoyaltyNight"
     },
@@ -1118,7 +1118,7 @@
     {
       "type": "color",
       "category": "border-colors",
-      "value": "#b8ed5cff",
+      "value": "#c4eb7fff",
       "originalValue": "{!DARK_COMPASS_GREEN_50}",
       "name": "borderLoyaltyNight"
     },
@@ -1204,14 +1204,14 @@
     {
       "type": "color",
       "category": "core-colors",
-      "value": "#b8ed5cff",
+      "value": "#c4eb7fff",
       "originalValue": "{!DARK_COMPASS_GREEN_50}",
       "name": "coreLoyaltyNight"
     },
     {
       "type": "color",
       "category": "status-colors",
-      "value": "#b8ed5cff",
+      "value": "#c4eb7fff",
       "originalValue": "{!DARK_COMPASS_GREEN_50}",
       "name": "statusLoyaltySpotNight"
     },
@@ -1358,7 +1358,7 @@
     {
       "type": "color",
       "category": "surface-colors",
-      "value": "#b8ed5cff",
+      "value": "#c4eb7fff",
       "originalValue": "{!DARK_COMPASS_GREEN_50}",
       "name": "surfaceLoyaltyNight"
     },
@@ -2256,7 +2256,7 @@
     {
       "type": "color",
       "category": "button-colors",
-      "value": "#a7c86cff",
+      "value": "#b8ed5cff",
       "originalValue": "{!COMPASS_GREEN_60}",
       "name": "privateButtonLoyaltyPressedBackgroundDay"
     },
@@ -2291,7 +2291,7 @@
     {
       "type": "color",
       "category": "button-colors",
-      "value": "#b8ed5cff",
+      "value": "#c4eb7fff",
       "originalValue": "{!DARK_COMPASS_GREEN_50}",
       "name": "privateButtonLoyaltyNormalBackgroundNight"
     },
@@ -3409,7 +3409,7 @@
       "value": "#c9fc70ff",
       "originalValue": "{!COMPASS_GREEN_50}",
       "name": "privateBadgeBackgroundLoyaltyColor",
-      "darkValue": "#b8ed5cff",
+      "darkValue": "#c4eb7fff",
       "originalDarkValue": "{!DARK_COMPASS_GREEN_50}"
     },
     {
@@ -3418,7 +3418,7 @@
       "value": "#c9fc70ff",
       "originalValue": "{!COMPASS_GREEN_50}",
       "name": "borderLoyaltyColor",
-      "darkValue": "#b8ed5cff",
+      "darkValue": "#c4eb7fff",
       "originalDarkValue": "{!DARK_COMPASS_GREEN_50}"
     },
     {
@@ -3473,7 +3473,7 @@
       "value": "#c9fc70ff",
       "originalValue": "{!COMPASS_GREEN_50}",
       "name": "coreLoyaltyColor",
-      "darkValue": "#b8ed5cff",
+      "darkValue": "#c4eb7fff",
       "originalDarkValue": "{!DARK_COMPASS_GREEN_50}"
     },
     {
@@ -3482,7 +3482,7 @@
       "value": "#c9fc70ff",
       "originalValue": "{!COMPASS_GREEN_50}",
       "name": "statusLoyaltySpotColor",
-      "darkValue": "#b8ed5cff",
+      "darkValue": "#c4eb7fff",
       "originalDarkValue": "{!DARK_COMPASS_GREEN_50}"
     },
     {
@@ -3581,7 +3581,7 @@
       "value": "#c9fc70ff",
       "originalValue": "{!COMPASS_GREEN_50}",
       "name": "surfaceLoyaltyColor",
-      "darkValue": "#b8ed5cff",
+      "darkValue": "#c4eb7fff",
       "originalDarkValue": "{!DARK_COMPASS_GREEN_50}"
     },
     {
@@ -4056,7 +4056,7 @@
     {
       "type": "color",
       "category": "button-colors",
-      "value": "#a7c86cff",
+      "value": "#b8ed5cff",
       "originalValue": "{!COMPASS_GREEN_60}",
       "name": "privateButtonLoyaltyPressedBackgroundColor",
       "darkValue": "#a7c86cff",
@@ -4122,7 +4122,7 @@
       "value": "#c9fc70ff",
       "originalValue": "{!COMPASS_GREEN_50}",
       "name": "privateButtonLoyaltyNormalBackgroundColor",
-      "darkValue": "#b8ed5cff",
+      "darkValue": "#c4eb7fff",
       "originalDarkValue": "{!DARK_COMPASS_GREEN_50}"
     },
     {
