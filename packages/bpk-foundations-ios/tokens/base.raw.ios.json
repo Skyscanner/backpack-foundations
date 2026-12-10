@@ -196,7 +196,7 @@
       "value": "#E3F0FF"
     },
     "COMPASS_GREEN_60": {
-      "value": "#A7C86C"
+      "value": "#B8ED5C"
     },
     "COMPASS_GREEN_50": {
       "value": "#C9FC70"
@@ -211,7 +211,7 @@
       "value": "#154679"
     },
     "COMPASS_GREEN_40": {
-      "value": "#D0EF99"
+      "value": "#DFFDA9"
     },
     "GREY_05": {
       "value": "#F5F7FA"
@@ -241,10 +241,10 @@
       "value": "#161616"
     },
     "DARK_COMPASS_GREEN_50": {
-      "value": "#B8ED5C"
+      "value": "#C4EB7F"
     },
     "DARK_COMPASS_GREEN_40": {
-      "value": "#C4EB7F"
+      "value": "#D0EF99"
     },
     "GREEN_MUTED": {
       "value": "#D4FFF2"
@@ -1499,7 +1499,7 @@
     "PRIVATE_BADGE_BACKGROUND_LOYALTY_NIGHT": {
       "type": "color",
       "category": "badge-colors",
-      "value": "#b8ed5cff",
+      "value": "#c4eb7fff",
       "originalValue": "{!DARK_COMPASS_GREEN_50}",
       "name": "PRIVATE_BADGE_BACKGROUND_LOYALTY_NIGHT"
     },
@@ -1513,7 +1513,7 @@
     "BORDER_LOYALTY_NIGHT": {
       "type": "color",
       "category": "border-colors",
-      "value": "#b8ed5cff",
+      "value": "#c4eb7fff",
       "originalValue": "{!DARK_COMPASS_GREEN_50}",
       "name": "BORDER_LOYALTY_NIGHT"
     },
@@ -1599,14 +1599,14 @@
     "CORE_LOYALTY_NIGHT": {
       "type": "color",
       "category": "core-colors",
-      "value": "#b8ed5cff",
+      "value": "#c4eb7fff",
       "originalValue": "{!DARK_COMPASS_GREEN_50}",
       "name": "CORE_LOYALTY_NIGHT"
     },
     "STATUS_LOYALTY_SPOT_NIGHT": {
       "type": "color",
       "category": "status-colors",
-      "value": "#b8ed5cff",
+      "value": "#c4eb7fff",
       "originalValue": "{!DARK_COMPASS_GREEN_50}",
       "name": "STATUS_LOYALTY_SPOT_NIGHT"
     },
@@ -1753,7 +1753,7 @@
     "SURFACE_LOYALTY_NIGHT": {
       "type": "color",
       "category": "surface-colors",
-      "value": "#b8ed5cff",
+      "value": "#c4eb7fff",
       "originalValue": "{!DARK_COMPASS_GREEN_50}",
       "name": "SURFACE_LOYALTY_NIGHT"
     },
@@ -2651,7 +2651,7 @@
     "PRIVATE_BUTTON_LOYALTY_PRESSED_BACKGROUND_DAY": {
       "type": "color",
       "category": "button-colors",
-      "value": "#a7c86cff",
+      "value": "#b8ed5cff",
       "originalValue": "{!COMPASS_GREEN_60}",
       "name": "PRIVATE_BUTTON_LOYALTY_PRESSED_BACKGROUND_DAY"
     },
@@ -2686,7 +2686,7 @@
     "PRIVATE_BUTTON_LOYALTY_NORMAL_BACKGROUND_NIGHT": {
       "type": "color",
       "category": "button-colors",
-      "value": "#b8ed5cff",
+      "value": "#c4eb7fff",
       "originalValue": "{!DARK_COMPASS_GREEN_50}",
       "name": "PRIVATE_BUTTON_LOYALTY_NORMAL_BACKGROUND_NIGHT"
     },
@@ -3804,7 +3804,7 @@
       "value": "#c9fc70ff",
       "originalValue": "{!COMPASS_GREEN_50}",
       "name": "PRIVATE_BADGE_BACKGROUND_LOYALTY_COLOR",
-      "darkValue": "#b8ed5cff",
+      "darkValue": "#c4eb7fff",
       "originalDarkValue": "{!DARK_COMPASS_GREEN_50}"
     },
     "BORDER_LOYALTY_COLOR": {
@@ -3813,7 +3813,7 @@
       "value": "#c9fc70ff",
       "originalValue": "{!COMPASS_GREEN_50}",
       "name": "BORDER_LOYALTY_COLOR",
-      "darkValue": "#b8ed5cff",
+      "darkValue": "#c4eb7fff",
       "originalDarkValue": "{!DARK_COMPASS_GREEN_50}"
     },
     "CANVAS_COLOR": {
@@ -3868,7 +3868,7 @@
       "value": "#c9fc70ff",
       "originalValue": "{!COMPASS_GREEN_50}",
       "name": "CORE_LOYALTY_COLOR",
-      "darkValue": "#b8ed5cff",
+      "darkValue": "#c4eb7fff",
       "originalDarkValue": "{!DARK_COMPASS_GREEN_50}"
     },
     "STATUS_LOYALTY_SPOT_COLOR": {
@@ -3877,7 +3877,7 @@
       "value": "#c9fc70ff",
       "originalValue": "{!COMPASS_GREEN_50}",
       "name": "STATUS_LOYALTY_SPOT_COLOR",
-      "darkValue": "#b8ed5cff",
+      "darkValue": "#c4eb7fff",
       "originalDarkValue": "{!DARK_COMPASS_GREEN_50}"
     },
     "STATUS_SUCCESS_SPOT_COLOR": {
@@ -3976,7 +3976,7 @@
       "value": "#c9fc70ff",
       "originalValue": "{!COMPASS_GREEN_50}",
       "name": "SURFACE_LOYALTY_COLOR",
-      "darkValue": "#b8ed5cff",
+      "darkValue": "#c4eb7fff",
       "originalDarkValue": "{!DARK_COMPASS_GREEN_50}"
     },
     "SURFACE_ELEVATED_COLOR": {
@@ -4451,7 +4451,7 @@
     "PRIVATE_BUTTON_LOYALTY_PRESSED_BACKGROUND_COLOR": {
       "type": "color",
       "category": "button-colors",
-      "value": "#a7c86cff",
+      "value": "#b8ed5cff",
       "originalValue": "{!COMPASS_GREEN_60}",
       "name": "PRIVATE_BUTTON_LOYALTY_PRESSED_BACKGROUND_COLOR",
       "darkValue": "#a7c86cff",
@@ -4517,7 +4517,7 @@
       "value": "#c9fc70ff",
       "originalValue": "{!COMPASS_GREEN_50}",
       "name": "PRIVATE_BUTTON_LOYALTY_NORMAL_BACKGROUND_COLOR",
-      "darkValue": "#b8ed5cff",
+      "darkValue": "#c4eb7fff",
       "originalDarkValue": "{!DARK_COMPASS_GREEN_50}"
     },
     "PRIVATE_BUTTON_LINK_ON_DARK_PRESSED_FOREGROUND_COLOR": {
