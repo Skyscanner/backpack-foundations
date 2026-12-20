@@ -62,8 +62,10 @@ jobs:
       
       # This is to avoud the issue where the branch isn't clean and prevents publishing.
       - name: Commit version changes
+        id: version-commit
         if: ${{ github.event_name == 'release' }}
         run: |
+          echo "base_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           git add .
           git commit -m "chore: update package versions to $RELEASE_VERSION [skip ci]" || echo "No changes to commit"
         env:
@@ -71,6 +73,7 @@ jobs:
 
       - name: Publish Foundations
         if: ${{ github.event_name == 'release' }}
-        run: npm run lerna:publish -- from-package --yes --no-git-tag-version --no-push
+        run: npm run lerna:publish -- from-package --yes --no-git-tag-version --no-push --git-head "$GIT_HEAD"
         env: 
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+          GIT_HEAD: ${{ steps.version-commit.outputs.base_sha }}
