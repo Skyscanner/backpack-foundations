@@ -394,7 +394,7 @@
       "value": "1.75rem"
     },
     "BORDER_RADIUS_MD": {
-      "value": ".75rem"
+      "value": "1rem"
     },
     "FONT_LINE_HEIGHT_XXXL": {
       "value": "3rem"
@@ -2738,7 +2738,7 @@
     },
     "BORDER_RADIUS_MD": {
       "type": "size",
-      "value": ".75rem",
+      "value": "1rem",
       "category": "radii",
       "originalValue": "{!BORDER_RADIUS_MD}",
       "name": "BORDER_RADIUS_MD"
@@ -3074,7 +3074,7 @@
     },
     "INPUT_LARGE_BORDER_RADIUS": {
       "category": "forms",
-      "value": ".75rem",
+      "value": "1rem",
       "type": "radius",
       "originalValue": "{!BORDER_RADIUS_MD}",
       "name": "INPUT_LARGE_BORDER_RADIUS"
@@ -3137,7 +3137,7 @@
     },
     "SELECT_LARGE_BORDER_RADIUS": {
       "category": "forms",
-      "value": ".75rem",
+      "value": "1rem",
       "type": "radius",
       "originalValue": "{!BORDER_RADIUS_MD}",
       "name": "SELECT_LARGE_BORDER_RADIUS"

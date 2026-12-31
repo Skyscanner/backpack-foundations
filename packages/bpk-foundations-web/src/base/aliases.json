@@ -53,7 +53,7 @@
     "SPACING_NONE": "0",
     "BORDER_RADIUS_XS": ".25rem",
     "BORDER_RADIUS_SM": ".5rem",
-    "BORDER_RADIUS_MD": ".75rem",
+    "BORDER_RADIUS_MD": "1rem",
     "BORDER_RADIUS_LG": "1.5rem",
     "BORDER_RADIUS_XL": "2.5rem",
     "BORDER_SIZE_SM": "1px",
